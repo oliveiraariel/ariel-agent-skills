@@ -19,7 +19,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.5.2",
+      "version": "0.6.0",
       "execution_profile": {
         "responsibility": "high",
         "model_tier_hint": "strong"
@@ -237,7 +237,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.1.1",
+      "version": "0.2.0",
       "evidence": [
         "documentation-governance/SKILL.md",
         "documentation-governance/references/artifact-catalog.md",

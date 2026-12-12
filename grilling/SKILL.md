@@ -4,7 +4,7 @@ description: Clarify ambiguous plans and software requirements through bounded, 
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Grilling — Decision Interview
@@ -67,3 +67,7 @@ During each round preserve a compact decision register (or link to the project's
 Conclude when material, applicable decision branches are answered, explicitly delegated, or marked as open blockers; the user has confirmed the shared understanding for decisions under their authority; and the downstream documentation producer knows the selected baseline, approved choices, open questions and target artifacts. Do not prolong an interview merely to fill irrelevant template sections.
 
 **Output:** a decision summary, Q/DEC traceability, affected document IDs, unresolved blockers, proposed handoff to `software-specification` or `grill-with-docs` and clear statement of whether any persistent artifact was actually written.
+
+## Project continuity
+
+For full-system/v1 consult [project progress](../documentation-governance/references/project-progress.md) and the registered phase before acting. Preserve IDs in handoffs. Only the operator can accept evidence, approve phases or enable remote publication.

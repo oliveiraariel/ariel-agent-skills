@@ -89,3 +89,14 @@ for name in (*names, "documentation-governance", "adaptive-orchestrator-bridge")
     assert "phase-interview.md" in read(name + "/SKILL.md")
 assert "NOT_PERSISTED" in read("documentation-governance/references/phase-interview.md")
 print("OK: interview dependencies, phase coverage and handoffs")
+
+assert profile["progress_version"] == 1
+assert sum(p["points"] for p in profile["phases"]) == 100
+activities = set()
+for phase in profile["phases"]:
+    assert sum(a["share"] for a in phase["activities"]) == 100
+    for a in phase["activities"]:
+        assert a["id"].startswith(phase["id"] + "-") and a["id"] not in activities
+        assert a["title"].strip() and a["share"] > 0
+        activities.add(a["id"])
+print(f"OK: {len(activities)} activities, 100 points")

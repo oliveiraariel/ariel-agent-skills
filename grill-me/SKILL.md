@@ -4,7 +4,7 @@ description: User-facing entry point for guided decision interviews that routes 
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Grill Me
@@ -22,3 +22,7 @@ For a software interview, first check the explicit product root for .engineering
 - Respect existing canonical decisions, user approval, and write authority. Never execute a plan just because the interview ended.
 
 **Done:** the user is in the correct interview workflow and understands whether the result is an in-chat decision handoff or persisted project documentation.
+
+## Project continuity
+
+For full-system/v1 consult [project progress](../documentation-governance/references/project-progress.md) and the registered phase before acting. Preserve IDs in handoffs. Only the operator can accept evidence, approve phases or enable remote publication.

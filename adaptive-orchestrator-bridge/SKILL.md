@@ -5,7 +5,7 @@ license: MIT
 user-invocable: true
 metadata:
   author: oliveiraariel
-  version: "1.3.0"
+  version: "1.3.1"
   openclaw:
     primaryEnv: OPENCLAW_GATEWAY_TOKEN
 ---
@@ -422,3 +422,7 @@ When Adaptive enables persistent investigation/recovery, the bridge remains a tr
 - Do not request provider/model overrides unless the user explicitly requires them and Gateway policy authorizes them.
 - Do not edit the Adaptive core to work around a denied execution policy.
 - If the helper reports missing prerequisites, report the missing prerequisite rather than silently bypassing the bridge.
+
+## Project continuity
+
+For full-system/v1 consult [project progress](../documentation-governance/references/project-progress.md) and the registered phase before acting. Preserve IDs in handoffs. Only the operator can accept evidence, approve phases or enable remote publication.

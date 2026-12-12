@@ -1,0 +1,235 @@
+{
+  "profile": "full-system/v1",
+  "phases": [
+    {
+      "id": "V",
+      "title": "Visão",
+      "artifacts": [
+        "DOC-01",
+        "DOC-02"
+      ],
+      "question": "Quem enfrenta qual problema e como medir melhora?",
+      "deliverable": "Público, fluxo atual, resultado, métrica, escopo V1 e exclusões.",
+      "exit": "O responsável confirma um exemplo de sucesso e um limite.",
+      "skills": [
+        "project-discovery",
+        "grilling"
+      ]
+    },
+    {
+      "id": "P",
+      "title": "Plano e governança",
+      "artifacts": [
+        "DOC-03",
+        "DOC-20"
+      ],
+      "question": "Quem decide e onde vale cada decisão?",
+      "deliverable": "Fases, riscos, responsáveis, versões, dependências, orçamento de execução e política de mudanças.",
+      "exit": "Fontes e alçadas definidas. Aprovar o plano não aprova o produto.",
+      "skills": [
+        "engineering-lifecycle",
+        "documentation-governance"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Levantamento",
+      "artifacts": [
+        "DOC-05",
+        "DOC-08"
+      ],
+      "question": "Como o trabalho acontece, inclusive nas exceções?",
+      "deliverable": "Mapa de atores e módulos, vocabulário, regras identificadas, origem, exemplos e dúvidas.",
+      "exit": "Cada regra crítica tem dono, exemplo e contraexemplo. Dúvidas com impacto ficam abertas.",
+      "skills": [
+        "grilling",
+        "grill-with-docs"
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Especificação",
+      "artifacts": [
+        "DOC-04",
+        "DOC-05",
+        "DOC-07",
+        "DOC-14",
+        "DOC-16"
+      ],
+      "question": "Qual comportamento pode ser verificado?",
+      "deliverable": "RF, RNF mensuráveis, restrições, critérios de aceitação, privacidade e matriz inicial.",
+      "exit": "Versão aprovada. Cada RF ativo tem critério observável e origem. Nenhuma ambiguidade crítica no recorte.",
+      "skills": [
+        "software-specification"
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Casos de uso",
+      "artifacts": [
+        "DOC-06",
+        "DOC-07"
+      ],
+      "question": "Quem pode iniciar, falhar e recuperar o fluxo?",
+      "deliverable": "Ator, gatilho, pré-condições, cenário principal, alternativas, erros e pós-condições.",
+      "exit": "Percorrer sucesso, acesso indevido e falha com o responsável. Ligar UC a RF e critérios.",
+      "skills": [
+        "software-specification"
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Mapa de domínio",
+      "artifacts": [
+        "DOC-08",
+        "DOC-09"
+      ],
+      "question": "Quais conceitos, estados e regras são do negócio?",
+      "deliverable": "Glossário, identidades, eventos, transições, invariantes e valores derivados.",
+      "exit": "Vocabulário comum aos casos de uso. Separar conceito, cálculo e persistência.",
+      "skills": [
+        "domain-modeling"
+      ]
+    },
+    {
+      "id": "06",
+      "title": "MER conceitual",
+      "artifacts": [
+        "DOC-09",
+        "DOC-10"
+      ],
+      "question": "Que fatos precisam persistir e como se relacionam?",
+      "deliverable": "Entidades, atributos relevantes, vínculos, cardinalidade mínima e máxima, propriedade.",
+      "exit": "Cada relação explica um cenário real. Validar ausência, multiplicidade e ciclo de vida.",
+      "skills": [
+        "domain-modeling"
+      ]
+    },
+    {
+      "id": "07",
+      "title": "DER lógico",
+      "artifacts": [
+        "DOC-10"
+      ],
+      "question": "Como representar as regras no modelo de dados?",
+      "deliverable": "Relações, identificadores, chaves, nulidade, unicidade, integridade e dicionário.",
+      "exit": "Mostrar quais invariantes cabem no banco e quais dependem da aplicação.",
+      "skills": [
+        "software-architecture"
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Modelo físico",
+      "artifacts": [
+        "DOC-10",
+        "DOC-16"
+      ],
+      "question": "Como criar e evoluir os dados com segurança?",
+      "deliverable": "Tipos, índices, DDL, migrações, dados de teste, recuperação e retenção.",
+      "exit": "Definir e revisar DDL, cenários de instalação limpa, migração e restauração em ambiente isolado. Validar em execução no desenvolvimento.",
+      "skills": [
+        "software-architecture",
+        "testing"
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Arquitetura",
+      "artifacts": [
+        "DOC-11",
+        "DOC-12",
+        "DOC-13",
+        "DOC-14",
+        "DOC-15"
+      ],
+      "question": "Quais decisões técnicas atendem aos RNFs?",
+      "deliverable": "Componentes, integrações, fluxos, permissões, ameaças, interfaces, decisões e alternativas.",
+      "exit": "Revisão de riscos e contratos. Decisões tecnológicas necessárias ao modelo físico podem vir antes.",
+      "skills": [
+        "software-architecture",
+        "security-review"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Backend e API",
+      "artifacts": [
+        "DOC-13",
+        "DOC-14",
+        "DOC-16",
+        "DOC-17"
+      ],
+      "question": "Que operação entrega o primeiro resultado útil?",
+      "deliverable": "Contrato, autenticação, autorização, erros, transações, versão e código por fluxo.",
+      "exit": "Executar testes unitários, de contrato, integração e isolamento com dados representativos.",
+      "skills": [
+        "implementation",
+        "testing"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Interface e integração",
+      "artifacts": [
+        "DOC-15",
+        "DOC-16",
+        "DOC-17"
+      ],
+      "question": "O usuário conclui a tarefa e entende as falhas?",
+      "deliverable": "Protótipo, estados vazio, espera, erro e sucesso, acessibilidade e interface integrada.",
+      "exit": "Validar fluxo real, permissões, teclado e telas relevantes. Protótipos podem antecipar a API.",
+      "skills": [
+        "web-frontend-design",
+        "testing"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Homologação",
+      "artifacts": [
+        "DOC-07",
+        "DOC-16",
+        "DOC-17"
+      ],
+      "question": "Que evidência sustenta cada aceite?",
+      "deliverable": "Matriz final, testes, defeitos, regressão, RNFs, revisão independente e aceite do responsável.",
+      "exit": "Critérios críticos cobertos na versão candidata. Falhas e testes omitidos têm decisão explícita.",
+      "skills": [
+        "testing",
+        "code-review",
+        "security-review"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Entrega e implantação",
+      "artifacts": [
+        "DOC-17",
+        "DOC-18",
+        "DOC-20"
+      ],
+      "question": "Qual versão foi entregue e como reverter?",
+      "deliverable": "Pacote ou imagem, versão, hash, notas, configuração, migração e plano de reversão.",
+      "exit": "Instalar o artefato exato em ambiente alvo de teste, validar e obter autorização separada para publicar.",
+      "skills": [
+        "integration-release"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Operação e evolução",
+      "artifacts": [
+        "DOC-19",
+        "DOC-20"
+      ],
+      "question": "Quem mantém, monitora e recupera o sistema?",
+      "deliverable": "Manual de operação, responsáveis, alertas, suporte, cópia e restauração, aprendizado e desativação.",
+      "exit": "Responsável aceita a transição. Exercitar recuperação e abrir novo ciclo para mudanças.",
+      "skills": [
+        "project-handoff",
+        "investigation"
+      ]
+    }
+  ]
+}

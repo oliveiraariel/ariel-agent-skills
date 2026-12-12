@@ -4,12 +4,16 @@ description: Select and coordinate the minimum evidence-gated engineering flow n
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.5.2"
+  version: "0.6.0"
 ---
 
 # Engineering Lifecycle
 
 Use this as the coordinating engineering entry point when the correct path is not already obvious.
+
+## New end-to-end systems
+
+For a new system without an approved baseline, start with discovery and documentation-governance. Ask who needs what outcome, then resolve business rules with the owner. Offer the full-system/v1 profile for governed delivery. When .engineering/manifest.json exists, read the current phase and approved sources before planning or resuming. Never approve your own phase or advance because a worker finished. Keep independent read-only analysis possible. Preserve existing lightweight workflows outside this profile.
 
 ## Workflow
 

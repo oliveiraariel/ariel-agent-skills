@@ -117,3 +117,7 @@ GitHub Actions runs both classes of validation on `main`, feature branches, and 
 - Avoid duplicate skills when one coherent skill can absorb the useful mechanism.
 
 The upstream evaluation and keep/discard decisions are documented in [`docs/MATT-SKILLS-EVALUATION.md`](./docs/MATT-SKILLS-EVALUATION.md).
+
+## Full-system profile
+
+[Start from an idea and govern delivery](documentation-governance/references/full-system.md) with the optional full-system/v1 profile.

@@ -47,6 +47,29 @@
             "Q-V-1"
           ]
         }
+      ],
+      "points": 2,
+      "activities": [
+        {
+          "id": "V-1",
+          "title": "Identificar público e problema",
+          "share": 30
+        },
+        {
+          "id": "V-2",
+          "title": "Medir sucesso com um exemplo",
+          "share": 35
+        },
+        {
+          "id": "V-3",
+          "title": "Delimitar primeira versão",
+          "share": 30
+        },
+        {
+          "id": "V-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -95,6 +118,29 @@
             "Q-P-1"
           ]
         }
+      ],
+      "points": 2,
+      "activities": [
+        {
+          "id": "P-1",
+          "title": "Inventariar DOC-01 a DOC-20",
+          "share": 30
+        },
+        {
+          "id": "P-2",
+          "title": "Definir responsáveis e riscos",
+          "share": 35
+        },
+        {
+          "id": "P-3",
+          "title": "Planejar marcos e critérios de aceite",
+          "share": 30
+        },
+        {
+          "id": "P-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -142,6 +188,29 @@
           "after": [
             "Q-02-1"
           ]
+        }
+      ],
+      "points": 5,
+      "activities": [
+        {
+          "id": "02-1",
+          "title": "Mapear atores e fluxos",
+          "share": 30
+        },
+        {
+          "id": "02-2",
+          "title": "Identificar RF, RNF e regras",
+          "share": 35
+        },
+        {
+          "id": "02-3",
+          "title": "Validar exceções e prioridades",
+          "share": 30
+        },
+        {
+          "id": "02-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
         }
       ]
     },
@@ -202,6 +271,29 @@
             "Q-03-1"
           ]
         }
+      ],
+      "points": 3,
+      "activities": [
+        {
+          "id": "03-1",
+          "title": "Detalhar cenários e dados",
+          "share": 30
+        },
+        {
+          "id": "03-2",
+          "title": "Especificar critérios mensuráveis",
+          "share": 35
+        },
+        {
+          "id": "03-3",
+          "title": "Vincular regras e critérios na matriz",
+          "share": 30
+        },
+        {
+          "id": "03-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -248,6 +340,29 @@
           "after": [
             "Q-04-1"
           ]
+        }
+      ],
+      "points": 3,
+      "activities": [
+        {
+          "id": "04-1",
+          "title": "Descrever pré-condições e fluxo principal",
+          "share": 30
+        },
+        {
+          "id": "04-2",
+          "title": "Simular alternativas e falhas",
+          "share": 35
+        },
+        {
+          "id": "04-3",
+          "title": "Validar pós-condições",
+          "share": 30
+        },
+        {
+          "id": "04-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
         }
       ]
     },
@@ -296,6 +411,29 @@
             "Q-05-1"
           ]
         }
+      ],
+      "points": 3,
+      "activities": [
+        {
+          "id": "05-1",
+          "title": "Uniformizar vocabulário",
+          "share": 30
+        },
+        {
+          "id": "05-2",
+          "title": "Modelar invariantes e limites",
+          "share": 35
+        },
+        {
+          "id": "05-3",
+          "title": "Conferir cenários com o domínio",
+          "share": 30
+        },
+        {
+          "id": "05-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -343,6 +481,49 @@
             "Q-06-1"
           ]
         }
+      ],
+      "points": 3,
+      "activities": [
+        {
+          "id": "06-1",
+          "title": "Identificar entidades",
+          "share": 15
+        },
+        {
+          "id": "06-2",
+          "title": "Definir atributos",
+          "share": 15
+        },
+        {
+          "id": "06-3",
+          "title": "Modelar relacionamentos",
+          "share": 20
+        },
+        {
+          "id": "06-4",
+          "title": "Conferir cardinalidades",
+          "share": 15
+        },
+        {
+          "id": "06-5",
+          "title": "Validar regras",
+          "share": 10
+        },
+        {
+          "id": "06-6",
+          "title": "Desenhar modelo",
+          "share": 10
+        },
+        {
+          "id": "06-7",
+          "title": "Revisar consistência",
+          "share": 10
+        },
+        {
+          "id": "06-8",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -385,6 +566,29 @@
           "after": [
             "Q-07-1"
           ]
+        }
+      ],
+      "points": 3,
+      "activities": [
+        {
+          "id": "07-1",
+          "title": "Definir chaves e vínculos",
+          "share": 30
+        },
+        {
+          "id": "07-2",
+          "title": "Verificar normalização",
+          "share": 35
+        },
+        {
+          "id": "07-3",
+          "title": "Testar integridade lógica",
+          "share": 30
+        },
+        {
+          "id": "07-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
         }
       ]
     },
@@ -433,6 +637,29 @@
           "after": [
             "Q-08-1"
           ]
+        }
+      ],
+      "points": 2,
+      "activities": [
+        {
+          "id": "08-1",
+          "title": "Planejar tipos e índices",
+          "share": 30
+        },
+        {
+          "id": "08-2",
+          "title": "Preparar migrações",
+          "share": 35
+        },
+        {
+          "id": "08-3",
+          "title": "Ensaiar recuperação em plano de teste",
+          "share": 30
+        },
+        {
+          "id": "08-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
         }
       ]
     },
@@ -494,6 +721,29 @@
             "Q-09-1"
           ]
         }
+      ],
+      "points": 4,
+      "activities": [
+        {
+          "id": "09-1",
+          "title": "Comparar alternativas e registrar ADR",
+          "share": 30
+        },
+        {
+          "id": "09-2",
+          "title": "Definir contratos e limites de confiança",
+          "share": 35
+        },
+        {
+          "id": "09-3",
+          "title": "Revisar desempenho e observabilidade",
+          "share": 30
+        },
+        {
+          "id": "09-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -550,6 +800,29 @@
             "Q-10-1"
           ]
         }
+      ],
+      "points": 22,
+      "activities": [
+        {
+          "id": "10-1",
+          "title": "Implementar persistência e regras",
+          "share": 30
+        },
+        {
+          "id": "10-2",
+          "title": "Implementar contratos e autorização",
+          "share": 35
+        },
+        {
+          "id": "10-3",
+          "title": "Verificar integração e erros",
+          "share": 30
+        },
+        {
+          "id": "10-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -601,6 +874,29 @@
           "after": [
             "Q-11-1"
           ]
+        }
+      ],
+      "points": 18,
+      "activities": [
+        {
+          "id": "11-1",
+          "title": "Implementar fluxos e estados",
+          "share": 30
+        },
+        {
+          "id": "11-2",
+          "title": "Integrar serviços",
+          "share": 35
+        },
+        {
+          "id": "11-3",
+          "title": "Conferir acessibilidade e telas",
+          "share": 30
+        },
+        {
+          "id": "11-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
         }
       ]
     },
@@ -655,6 +951,29 @@
             "Q-12-1"
           ]
         }
+      ],
+      "points": 20,
+      "activities": [
+        {
+          "id": "12-1",
+          "title": "Executar regressão por critério",
+          "share": 30
+        },
+        {
+          "id": "12-2",
+          "title": "Revisar segurança e desempenho",
+          "share": 35
+        },
+        {
+          "id": "12-3",
+          "title": "Homologar evidências da versão",
+          "share": 30
+        },
+        {
+          "id": "12-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -706,6 +1025,29 @@
             "Q-13-1"
           ]
         }
+      ],
+      "points": 6,
+      "activities": [
+        {
+          "id": "13-1",
+          "title": "Empacotar versão testada",
+          "share": 30
+        },
+        {
+          "id": "13-2",
+          "title": "Verificar hash e relatório",
+          "share": 35
+        },
+        {
+          "id": "13-3",
+          "title": "Ensaiar instalação e reversão",
+          "share": 30
+        },
+        {
+          "id": "13-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     },
     {
@@ -754,8 +1096,32 @@
             "Q-14-1"
           ]
         }
+      ],
+      "points": 4,
+      "activities": [
+        {
+          "id": "14-1",
+          "title": "Confirmar suporte e alertas",
+          "share": 30
+        },
+        {
+          "id": "14-2",
+          "title": "Ensaiar restauração",
+          "share": 35
+        },
+        {
+          "id": "14-3",
+          "title": "Planejar manutenção e desativação",
+          "share": 30
+        },
+        {
+          "id": "14-4",
+          "title": "Revisar evidências e aprovar a fase",
+          "share": 5
+        }
       ]
     }
   ],
-  "interview_version": 1
+  "interview_version": 1,
+  "progress_version": 1
 }

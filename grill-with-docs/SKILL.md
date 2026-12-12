@@ -4,7 +4,7 @@ description: Conduct documentation-driven software decision interviews and persi
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Grill With Docs — Elicitation With Durable Records
@@ -46,3 +46,7 @@ Produce a small **document-ready handoff** to `software-specification`, `domain-
 `baseline | artifact manifest | DEC/Q links | approved requirements/rules | glossary/ADR pointers | open decisions and blocker owners | persisted file paths | verification of writes | next safe step`.
 
 An implementer should not need to reconstruct the interview from chat to understand the approved behavior. Do not mark a requirement `VERIFIED` unless executable evidence actually supports it.
+
+## Project continuity
+
+For full-system/v1 consult [project progress](../documentation-governance/references/project-progress.md) and the registered phase before acting. Preserve IDs in handoffs. Only the operator can accept evidence, approve phases or enable remote publication.

@@ -4,7 +4,7 @@ description: Select and coordinate the minimum evidence-gated engineering flow n
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Engineering Lifecycle
@@ -103,3 +103,7 @@ A successful retest after a non-trivial investigation is a learning trigger: kee
 ## Completion gate
 
 The lifecycle is complete only when the requested outcome is integrated or intentionally stopped with a documented blocker, all required terminal obligations are satisfied or explicitly blocked, required evidence is attached, no recoverable asynchronous work remains unaccounted for, and the next state is unambiguous.
+
+## Project continuity
+
+For full-system/v1 consult [project progress](../documentation-governance/references/project-progress.md) and the registered phase before acting. Preserve IDs in handoffs. Only the operator can accept evidence, approve phases or enable remote publication.

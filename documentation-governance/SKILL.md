@@ -4,7 +4,7 @@ description: Establish and audit a proportional, traceable software documentatio
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Documentation Governance
@@ -48,3 +48,7 @@ Use the [profile guide](references/full-system.md) and [versioned phase map](ref
 ## Completion gate
 
 Documentation governance is ready when the artifact inventory is explicit, essential/triggered content is present or openly blocked, no competing current authority exists, crucial decisions are traceable and versioned, critical acceptance requirements have verification mappings, unresolved questions and implementation gaps are visible, and another agent can safely proceed from documented sources without reconstructing an interview.
+
+## Project continuity
+
+For full-system/v1 consult [project progress](../documentation-governance/references/project-progress.md) and the registered phase before acting. Preserve IDs in handoffs. Only the operator can accept evidence, approve phases or enable remote publication.

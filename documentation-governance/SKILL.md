@@ -4,7 +4,7 @@ description: Establish and audit a proportional, traceable software documentatio
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Documentation Governance
@@ -12,6 +12,10 @@ metadata:
 Own **the documentation system**, not every technical decision. Use for greenfield documentation planning, legacy documentation audits, PRD/SRS organization, evidence handoff, and reconciliations across repositories, agents, and document platforms.
 
 Read [the artifact catalog](references/artifact-catalog.md) before choosing deliverables. Read [the elicitation coverage matrix](references/elicitation-coverage.md) when deciding what to ask or when reviewing unanswered requirements. Read [the artifact contract and quality gates](references/artifact-contracts.md) before publishing or auditing documents.
+
+## Phase-aware interviews
+
+For full-system/v1 interview coverage, use the [phase interview protocol](references/phase-interview.md) before approving documentation. A closed interview does not grant execution authority.
 
 ## New end-to-end systems
 

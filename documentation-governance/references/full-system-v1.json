@@ -14,6 +14,39 @@
       "skills": [
         "project-discovery",
         "grilling"
+      ],
+      "interview": [
+        {
+          "id": "Q-V-1",
+          "question": "Quem enfrenta qual problema e como medir melhora?",
+          "artifacts": [
+            "DOC-01",
+            "DOC-02"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-V-2",
+          "question": "Qual tarefa a pessoa tenta concluir hoje e onde encontra dificuldade?",
+          "artifacts": [
+            "DOC-01",
+            "DOC-02"
+          ],
+          "after": [
+            "Q-V-1"
+          ]
+        },
+        {
+          "id": "Q-V-3",
+          "question": "O que ficará fora da primeira versão e por quê?",
+          "artifacts": [
+            "DOC-01",
+            "DOC-02"
+          ],
+          "after": [
+            "Q-V-1"
+          ]
+        }
       ]
     },
     {
@@ -29,6 +62,39 @@
       "skills": [
         "engineering-lifecycle",
         "documentation-governance"
+      ],
+      "interview": [
+        {
+          "id": "Q-P-1",
+          "question": "Quem decide e onde vale cada decisão?",
+          "artifacts": [
+            "DOC-03",
+            "DOC-20"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-P-2",
+          "question": "Quem aprova mudanças, qual a prioridade e quais limites de tempo ou custo existem?",
+          "artifacts": [
+            "DOC-03",
+            "DOC-20"
+          ],
+          "after": [
+            "Q-P-1"
+          ]
+        },
+        {
+          "id": "Q-P-3",
+          "question": "Como encontrar a versão válida de uma decisão depois de uma mudança?",
+          "artifacts": [
+            "DOC-03",
+            "DOC-20"
+          ],
+          "after": [
+            "Q-P-1"
+          ]
+        }
       ]
     },
     {
@@ -44,6 +110,39 @@
       "skills": [
         "grilling",
         "grill-with-docs"
+      ],
+      "interview": [
+        {
+          "id": "Q-02-1",
+          "question": "Como o trabalho acontece, inclusive nas exceções?",
+          "artifacts": [
+            "DOC-05",
+            "DOC-08"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-02-2",
+          "question": "Conte um caso real, incluindo entradas, resultado e quem tem autorização.",
+          "artifacts": [
+            "DOC-05",
+            "DOC-08"
+          ],
+          "after": [
+            "Q-02-1"
+          ]
+        },
+        {
+          "id": "Q-02-3",
+          "question": "Quais exceções, conflitos de termos ou regras exigem outra decisão?",
+          "artifacts": [
+            "DOC-05",
+            "DOC-08"
+          ],
+          "after": [
+            "Q-02-1"
+          ]
+        }
       ]
     },
     {
@@ -61,6 +160,48 @@
       "exit": "Versão aprovada. Cada RF ativo tem critério observável e origem. Nenhuma ambiguidade crítica no recorte.",
       "skills": [
         "software-specification"
+      ],
+      "interview": [
+        {
+          "id": "Q-03-1",
+          "question": "Qual comportamento pode ser verificado?",
+          "artifacts": [
+            "DOC-04",
+            "DOC-05",
+            "DOC-07",
+            "DOC-14",
+            "DOC-16"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-03-2",
+          "question": "Quais entradas inválidas devem ser rejeitadas e qual resultado é observável?",
+          "artifacts": [
+            "DOC-04",
+            "DOC-05",
+            "DOC-07",
+            "DOC-14",
+            "DOC-16"
+          ],
+          "after": [
+            "Q-03-1"
+          ]
+        },
+        {
+          "id": "Q-03-3",
+          "question": "Quais limites de desempenho, segurança e privacidade precisam de testes mensuráveis?",
+          "artifacts": [
+            "DOC-04",
+            "DOC-05",
+            "DOC-07",
+            "DOC-14",
+            "DOC-16"
+          ],
+          "after": [
+            "Q-03-1"
+          ]
+        }
       ]
     },
     {
@@ -75,6 +216,39 @@
       "exit": "Percorrer sucesso, acesso indevido e falha com o responsável. Ligar UC a RF e critérios.",
       "skills": [
         "software-specification"
+      ],
+      "interview": [
+        {
+          "id": "Q-04-1",
+          "question": "Quem pode iniciar, falhar e recuperar o fluxo?",
+          "artifacts": [
+            "DOC-06",
+            "DOC-07"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-04-2",
+          "question": "Quais pré-condições, alternativas e permissões mudam o caminho principal?",
+          "artifacts": [
+            "DOC-06",
+            "DOC-07"
+          ],
+          "after": [
+            "Q-04-1"
+          ]
+        },
+        {
+          "id": "Q-04-3",
+          "question": "O que deve permanecer intacto após falha, cancelamento ou repetição?",
+          "artifacts": [
+            "DOC-06",
+            "DOC-07"
+          ],
+          "after": [
+            "Q-04-1"
+          ]
+        }
       ]
     },
     {
@@ -89,6 +263,39 @@
       "exit": "Vocabulário comum aos casos de uso. Separar conceito, cálculo e persistência.",
       "skills": [
         "domain-modeling"
+      ],
+      "interview": [
+        {
+          "id": "Q-05-1",
+          "question": "Quais conceitos, estados e regras são do negócio?",
+          "artifacts": [
+            "DOC-08",
+            "DOC-09"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-05-2",
+          "question": "Quais termos distintos descrevem a mesma coisa e o que possui identidade própria?",
+          "artifacts": [
+            "DOC-08",
+            "DOC-09"
+          ],
+          "after": [
+            "Q-05-1"
+          ]
+        },
+        {
+          "id": "Q-05-3",
+          "question": "Quais transições são proibidas e quais valores devem ser calculados?",
+          "artifacts": [
+            "DOC-08",
+            "DOC-09"
+          ],
+          "after": [
+            "Q-05-1"
+          ]
+        }
       ]
     },
     {
@@ -103,6 +310,39 @@
       "exit": "Cada relação explica um cenário real. Validar ausência, multiplicidade e ciclo de vida.",
       "skills": [
         "domain-modeling"
+      ],
+      "interview": [
+        {
+          "id": "Q-06-1",
+          "question": "Que fatos precisam persistir e como se relacionam?",
+          "artifacts": [
+            "DOC-09",
+            "DOC-10"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-06-2",
+          "question": "Que relação pode faltar ou ter vários participantes? Dê um exemplo de limite.",
+          "artifacts": [
+            "DOC-09",
+            "DOC-10"
+          ],
+          "after": [
+            "Q-06-1"
+          ]
+        },
+        {
+          "id": "Q-06-3",
+          "question": "Quem é dono dos dados e o que deve sobreviver a uma exclusão?",
+          "artifacts": [
+            "DOC-09",
+            "DOC-10"
+          ],
+          "after": [
+            "Q-06-1"
+          ]
+        }
       ]
     },
     {
@@ -116,6 +356,36 @@
       "exit": "Mostrar quais invariantes cabem no banco e quais dependem da aplicação.",
       "skills": [
         "software-architecture"
+      ],
+      "interview": [
+        {
+          "id": "Q-07-1",
+          "question": "Como representar as regras no modelo de dados?",
+          "artifacts": [
+            "DOC-10"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-07-2",
+          "question": "Quais chaves impedem duplicidade e quais campos podem ficar vazios?",
+          "artifacts": [
+            "DOC-10"
+          ],
+          "after": [
+            "Q-07-1"
+          ]
+        },
+        {
+          "id": "Q-07-3",
+          "question": "Que regra de integridade depende de uma transação ou da aplicação?",
+          "artifacts": [
+            "DOC-10"
+          ],
+          "after": [
+            "Q-07-1"
+          ]
+        }
       ]
     },
     {
@@ -131,6 +401,39 @@
       "skills": [
         "software-architecture",
         "testing"
+      ],
+      "interview": [
+        {
+          "id": "Q-08-1",
+          "question": "Como criar e evoluir os dados com segurança?",
+          "artifacts": [
+            "DOC-10",
+            "DOC-16"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-08-2",
+          "question": "Qual volume, crescimento e padrão de consulta justificam os índices?",
+          "artifacts": [
+            "DOC-10",
+            "DOC-16"
+          ],
+          "after": [
+            "Q-08-1"
+          ]
+        },
+        {
+          "id": "Q-08-3",
+          "question": "Como migrar, detectar perda de dados e restaurar uma cópia verificável?",
+          "artifacts": [
+            "DOC-10",
+            "DOC-16"
+          ],
+          "after": [
+            "Q-08-1"
+          ]
+        }
       ]
     },
     {
@@ -149,6 +452,48 @@
       "skills": [
         "software-architecture",
         "security-review"
+      ],
+      "interview": [
+        {
+          "id": "Q-09-1",
+          "question": "Quais decisões técnicas atendem aos RNFs?",
+          "artifacts": [
+            "DOC-11",
+            "DOC-12",
+            "DOC-13",
+            "DOC-14",
+            "DOC-15"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-09-2",
+          "question": "Quais fronteiras de confiança, dependências e contratos precisam de isolamento?",
+          "artifacts": [
+            "DOC-11",
+            "DOC-12",
+            "DOC-13",
+            "DOC-14",
+            "DOC-15"
+          ],
+          "after": [
+            "Q-09-1"
+          ]
+        },
+        {
+          "id": "Q-09-3",
+          "question": "Que alternativa arquitetural foi descartada e que mudança justificaria rever a decisão?",
+          "artifacts": [
+            "DOC-11",
+            "DOC-12",
+            "DOC-13",
+            "DOC-14",
+            "DOC-15"
+          ],
+          "after": [
+            "Q-09-1"
+          ]
+        }
       ]
     },
     {
@@ -166,6 +511,45 @@
       "skills": [
         "implementation",
         "testing"
+      ],
+      "interview": [
+        {
+          "id": "Q-10-1",
+          "question": "Que operação entrega o primeiro resultado útil?",
+          "artifacts": [
+            "DOC-13",
+            "DOC-14",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-10-2",
+          "question": "Como a operação trata repetição, autorização e atualizações simultâneas?",
+          "artifacts": [
+            "DOC-13",
+            "DOC-14",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": [
+            "Q-10-1"
+          ]
+        },
+        {
+          "id": "Q-10-3",
+          "question": "Que teste de contrato e de integração comprova sucesso e falha sem efeitos parciais?",
+          "artifacts": [
+            "DOC-13",
+            "DOC-14",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": [
+            "Q-10-1"
+          ]
+        }
       ]
     },
     {
@@ -182,6 +566,42 @@
       "skills": [
         "web-frontend-design",
         "testing"
+      ],
+      "interview": [
+        {
+          "id": "Q-11-1",
+          "question": "O usuário conclui a tarefa e entende as falhas?",
+          "artifacts": [
+            "DOC-15",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-11-2",
+          "question": "Como a interface apresenta espera, ausência de dados e erros recuperáveis?",
+          "artifacts": [
+            "DOC-15",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": [
+            "Q-11-1"
+          ]
+        },
+        {
+          "id": "Q-11-3",
+          "question": "Como validar navegação por teclado, telas necessárias e permissões com o serviço real?",
+          "artifacts": [
+            "DOC-15",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": [
+            "Q-11-1"
+          ]
+        }
       ]
     },
     {
@@ -199,6 +619,42 @@
         "testing",
         "code-review",
         "security-review"
+      ],
+      "interview": [
+        {
+          "id": "Q-12-1",
+          "question": "Que evidência sustenta cada aceite?",
+          "artifacts": [
+            "DOC-07",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-12-2",
+          "question": "Que versão, ambiente e evidência comprovam cada critério, inclusive exceções?",
+          "artifacts": [
+            "DOC-07",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": [
+            "Q-12-1"
+          ]
+        },
+        {
+          "id": "Q-12-3",
+          "question": "Qual falha obriga a reabrir a implementação e quem aceita o risco residual?",
+          "artifacts": [
+            "DOC-07",
+            "DOC-16",
+            "DOC-17"
+          ],
+          "after": [
+            "Q-12-1"
+          ]
+        }
       ]
     },
     {
@@ -214,6 +670,42 @@
       "exit": "Instalar o artefato exato em ambiente alvo de teste, validar e obter autorização separada para publicar.",
       "skills": [
         "integration-release"
+      ],
+      "interview": [
+        {
+          "id": "Q-13-1",
+          "question": "Qual versão foi entregue e como reverter?",
+          "artifacts": [
+            "DOC-17",
+            "DOC-18",
+            "DOC-20"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-13-2",
+          "question": "Como provar que o artefato instalado é o mesmo que passou nos testes?",
+          "artifacts": [
+            "DOC-17",
+            "DOC-18",
+            "DOC-20"
+          ],
+          "after": [
+            "Q-13-1"
+          ]
+        },
+        {
+          "id": "Q-13-3",
+          "question": "Quem autoriza a publicação e como reverter se a instalação falhar?",
+          "artifacts": [
+            "DOC-17",
+            "DOC-18",
+            "DOC-20"
+          ],
+          "after": [
+            "Q-13-1"
+          ]
+        }
       ]
     },
     {
@@ -229,7 +721,41 @@
       "skills": [
         "project-handoff",
         "investigation"
+      ],
+      "interview": [
+        {
+          "id": "Q-14-1",
+          "question": "Quem mantém, monitora e recupera o sistema?",
+          "artifacts": [
+            "DOC-19",
+            "DOC-20"
+          ],
+          "after": []
+        },
+        {
+          "id": "Q-14-2",
+          "question": "Quem responde aos alertas e quais tempos de recuperação são aceitáveis?",
+          "artifacts": [
+            "DOC-19",
+            "DOC-20"
+          ],
+          "after": [
+            "Q-14-1"
+          ]
+        },
+        {
+          "id": "Q-14-3",
+          "question": "Como ensaiar restauração, conduzir mudanças e desativar o serviço preservando os dados exigidos?",
+          "artifacts": [
+            "DOC-19",
+            "DOC-20"
+          ],
+          "after": [
+            "Q-14-1"
+          ]
+        }
       ]
     }
-  ]
+  ],
+  "interview_version": 1
 }

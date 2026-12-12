@@ -4,7 +4,7 @@ description: Conduct documentation-driven software decision interviews and persi
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Grill With Docs — Elicitation With Durable Records
@@ -12,6 +12,10 @@ metadata:
 Use when the user wants to clarify a software project, feature or system design **and** preserve decisions so a different skill, agent or session can prepare an implementable specification without replaying the conversation.
 
 Compose `project-discovery`, `documentation-governance`, `grilling` and `domain-modeling` as needed. Consult `software-architecture` when material architectural alternatives arise. Do not assume any particular tool invocation interface: select available skills/capabilities or read their local `SKILL.md` instructions if the runtime does not support automatic composition.
+
+## Phase-aware interviews
+
+For full-system/v1 use the [phase interview protocol](../documentation-governance/references/phase-interview.md) and adaptive-engineering interview. With explicit authority, persist Q-ID, answer, source and status through the operator commands against the product root. Keep the phase note consistent with the decision record. Re-read both. Never edit .engineering directly or approve a phase on behalf of the owner.
 
 ## Startup and authority
 

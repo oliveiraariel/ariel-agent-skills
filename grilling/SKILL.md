@@ -4,12 +4,16 @@ description: Clarify ambiguous plans and software requirements through bounded, 
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Grilling — Decision Interview
 
 Use when the user asks to "grill" an idea, stress-test a plan, clarify an ambiguous software objective, or resolve material decisions before implementation. Interview for **decisions**, not for discoverable facts. Stay useful for non-software topics: the software documentation and architecture rules below activate only when the objective concerns software.
+
+## Phase-aware interviews
+
+For a full-system/v1 project, follow the [phase interview protocol](../documentation-governance/references/phase-interview.md) before the general workflow. Read the product's .engineering/manifest.json and the current adaptive-engineering interview. Consult the [reference profile](../documentation-governance/references/full-system-v1.json) only for new projects. The installed project snapshot governs an existing interview. Recalculate dependencies after each answer. Branch beyond the seed questions for contradictions, missing evidence, risks and exceptions. Stop with unresolved blockers visible. Never impersonate the reviewer.
 
 ## 1. Discover and classify
 

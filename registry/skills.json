@@ -154,7 +154,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "1.0.0",
+      "version": "1.1.0",
       "evidence": [
         "grilling/SKILL.md"
       ]
@@ -178,7 +178,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "1.0.0",
+      "version": "1.1.0",
       "evidence": [
         "grill-me/SKILL.md"
       ]
@@ -209,7 +209,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "1.0.0",
+      "version": "1.1.0",
       "evidence": [
         "grill-with-docs/SKILL.md",
         "software-architecture/references/pattern-decision-guide.md"
@@ -237,7 +237,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.2.0",
+      "version": "0.3.0",
       "evidence": [
         "documentation-governance/SKILL.md",
         "documentation-governance/references/artifact-catalog.md",
@@ -668,7 +668,7 @@
       "compatible_runtimes": [
         "openclaw"
       ],
-      "version": "1.2.0",
+      "version": "1.3.0",
       "execution_profile": {
         "responsibility": "runtime-bridge",
         "model_tier_hint": "orchestrator-policy"

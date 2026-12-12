@@ -5,7 +5,7 @@ license: MIT
 user-invocable: true
 metadata:
   author: oliveiraariel
-  version: "1.2.0"
+  version: "1.3.0"
   openclaw:
     primaryEnv: OPENCLAW_GATEWAY_TOKEN
 ---
@@ -13,6 +13,10 @@ metadata:
 # Adaptive Orchestrator Bridge
 
 This skill is a **thin invocation bridge**. It is not the orchestrator and must not reproduce Adaptive planning, policy, claims, frontier, evaluation, concurrency, fan-in, recovery, or replanning logic inside the prompt.
+
+## Phase-aware interviews
+
+For full-system/v1 detect .engineering/manifest.json at the explicit project root first. Use the [phase interview protocol](../documentation-governance/references/phase-interview.md). When blocked, route decisions to grilling and grill-with-docs before requesting production work. One execution covers the authorized current phase only. Never bypass a gate via --single-unit or dispatch. On phase approval, a new objective starts a new run. Preserve orchestrations within the same phase.
 
 ## When to use
 
@@ -31,7 +35,7 @@ The bridge intentionally has **no implicit default execution mode**. If neither 
 
 Do not manually simulate a multiagent plan in this skill. In multi-agent mode the Adaptive engine owns the Work Graph, ready frontier, worker count, skill selection, model routing, concurrency, continuous slot replenishment, evaluation, fan-in, recovery, and bounded replanning.
 
-For one user request that is clearly project work, invoke the bridge **exactly once** with `--multi-agent` or `--durable-single-worker`. Do not split phases such as discovery, implementation, tests, packaging, or handoff into separate top-level bridge invocations; those phases belong inside one Adaptive Work Graph. A handoff-only request is a legitimate `--single-unit` task when it truly asks only for one bounded artifact, no project mutation beyond that artifact, and no durable continuity requirement.
+For one authorized scope of project work (one current phase under full-system/v1), invoke the bridge **exactly once** with `--multi-agent` or `--durable-single-worker`. For projects outside full-system/v1 the following rule applies. Do not split phases such as discovery, implementation, tests, packaging, or handoff into separate top-level bridge invocations; those phases belong inside one Adaptive Work Graph. Outside full-system/v1, a handoff-only request is a legitimate `--single-unit` task when it truly asks only for one bounded artifact, no project mutation beyond that artifact, and no durable continuity requirement.
 
 ## Invocation
 

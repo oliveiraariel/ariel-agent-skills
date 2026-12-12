@@ -11,7 +11,10 @@ Use para uma iniciativa nova com escopo de entrega integral, após o responsáve
 ```sh
 adaptive-engineering init --profile /caminho/documentation-governance/references/full-system-v1.json
 adaptive-engineering status
+adaptive-engineering interview
 ```
+
+Siga o [roteiro de entrevista](phase-interview.md) em cada fase. O aceite exige respostas ou dispensas justificadas para todas as perguntas registradas, inclusive as adicionais.
 
 A sequência do [perfil](full-system-v1.json) identifica as perguntas, entregas, skills e critérios de cada fase. A cópia local fixa a versão. Produza a ata da fase em docs/engineering/ID.md. Inclua fontes, escopo, decisões, dúvidas, artefatos e evidências. No plano, classifique os 20 DOC do [catálogo](artifact-catalog.md) com responsável e localização. Justifique cada dispensa condicional. Exija cobertura do DOC-07 no perfil completo. Um artefato pode ser seção ou referência.
 

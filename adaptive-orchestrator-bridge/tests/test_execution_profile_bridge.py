@@ -66,3 +66,13 @@ def test_management_cannot_be_combined_with_new_orchestration(mocked_bridge):
         "fallback-direto", "--durable-single-worker", "--all-pending"
     ]) == 2
     assert mocked_bridge == []
+
+
+@pytest.mark.parametrize("mode", ["--single-unit", "dispatch"])
+def test_governed_product_requires_scheduler(mode, tmp_path, mocked_bridge, capsys):
+    (tmp_path / ".engineering").mkdir()
+    (tmp_path / ".engineering/manifest.json").write_text("{}")
+    assert bridge.main([mode, "--project-root", str(tmp_path), "--objective", "write",
+                        "--accept", "done"]) == 2
+    assert "BRIDGE_ENGINEERING_SCOPE_REQUIRED" in capsys.readouterr().err
+    assert not mocked_bridge

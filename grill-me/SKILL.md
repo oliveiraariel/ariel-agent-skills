@@ -4,12 +4,16 @@ description: User-facing entry point for guided decision interviews that routes 
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Grill Me
 
 This is a **thin entry point** for users who say "grill me", "/grill-me", or request a rigorous interrogation of an idea or design.
+
+## Phase-aware interviews
+
+For a software interview, first check the explicit product root for .engineering/manifest.json. If present, delegate the current phase to grilling using the [phase interview protocol](../documentation-governance/references/phase-interview.md). Preserve question IDs and the chat-only default. If starting from an idea, offer the full-system/v1 workflow before proposing technology.
 
 - Select the existing `grilling` capability in the active runtime and follow its complete workflow. If the runtime cannot load another skill automatically, read `../grilling/SKILL.md` directly and apply it. Do **not** assume a proprietary "Skill" tool exists.
 - Preserve generic, non-software interview behavior; do not impose software deliverables on unrelated decisions.

@@ -74,3 +74,18 @@ def visit(name: str) -> None:
 for name in skills:
     visit(name)
 print("OK: portable skills, question coverage, persisted-decision safeguards, architectural guide and dependency DAG")
+
+profile = json.loads(read("documentation-governance/references/full-system-v1.json"))
+assert profile["interview_version"] == 1
+for phase in profile["phases"]:
+    known, covered = set(), set()
+    for seed in phase["interview"]:
+        assert seed["id"].startswith(f"Q-{phase['id']}-") and seed["id"] not in known
+        assert seed["question"].strip() and set(seed["after"]) <= known
+        known.add(seed["id"])
+        covered.update(seed["artifacts"])
+    assert len(known) >= 3 and covered == set(phase["artifacts"])
+for name in (*names, "documentation-governance", "adaptive-orchestrator-bridge"):
+    assert "phase-interview.md" in read(name + "/SKILL.md")
+assert "NOT_PERSISTED" in read("documentation-governance/references/phase-interview.md")
+print("OK: interview dependencies, phase coverage and handoffs")

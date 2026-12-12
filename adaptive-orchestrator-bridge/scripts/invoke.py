@@ -970,6 +970,14 @@ def main(argv: list[str] | None = None) -> int:
         if requested_concurrency is None:
             arguments.extend(("--max-concurrency", "1"))
 
+    if adaptive_command in {"run", "dispatch"}:
+        root = _project_root_from_arguments(arguments) or Path.cwd()
+        if any((folder / ".engineering" / "manifest.json").exists()
+               for folder in (root, *root.parents)):
+            print("BRIDGE_ENGINEERING_SCOPE_REQUIRED: use --durable-single-worker "
+                  "or --multi-agent at the governed project root.", file=sys.stderr)
+            return 2
+
     if single_unit and not _has_nonempty_option(arguments, "--accept"):
         print(
             "BRIDGE_SINGLE_WORK_UNIT_ACCEPTANCE_REQUIRED: --single-unit "

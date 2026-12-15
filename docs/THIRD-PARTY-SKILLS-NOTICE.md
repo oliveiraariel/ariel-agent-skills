@@ -35,3 +35,7 @@ SOFTWARE.
 ```
 
 Original upstream portions and derivative adaptations remain subject to the applicable MIT notice above; independently authored contributions retain their existing license and ownership.
+
+## Skillpper / KipperDev research attribution
+
+Evaluated https://github.com/kipperacademy/skillpper/tree/9c20c28a411c55ebfe4d0564e2aa77cbb29cd1c1 on 2026-12-15. Credit for the original Skillpper work belongs to its contributors, including the authors of skillpper-saver, ai-memory-obsidian, good-design, concept-to-excalidraw and prepare-technical-slides. No repository-wide license was declared in the inspected snapshot. No source files, reference assets, scripts or distinctive text were copied. The independently authored engineering guidance here draws on general workflow concepts and is licensed by this repository only for its own original expression. See [the complete comparison](SKILLPPER-SKILLS-EVALUATION.md).

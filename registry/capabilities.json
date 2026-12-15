@@ -112,6 +112,14 @@
     {
       "id": "improvement.retrospective",
       "description": "Review a coding session to recommend durable improvements to agent guidance, tools and deterministic quality gates."
+    },
+    {
+      "id": "execution.efficiency",
+      "description": "Optimize execution economy under the existing runtime and quality contract."
+    },
+    {
+      "id": "documentation.technical-visualization",
+      "description": "Explain technical concepts and system behavior using accurate, portable, editable visuals."
     }
   ]
 }

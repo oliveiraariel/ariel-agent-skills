@@ -4,7 +4,7 @@ description: Design, build, review, and refine accessible responsive web interfa
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Web Frontend Design
@@ -89,6 +89,10 @@ Before substantial visual implementation, define or infer:
 - **Constraints** — accessibility, responsive behavior, framework/platform compatibility, performance, browser support, localization, and content variability.
 
 For redesigns, explicitly decide whether the task is **preserve-and-improve** or **replace-visual-direction**. Do not silently turn one into the other.
+
+## Product journey evaluation
+
+For acquisition, onboarding, checkout, recurring usage, subscriptions or offboarding, consult `references/product-journey.md` when the objective includes more than visual presentation. Evaluate the transition from a truthful promise to the user's first useful outcome, identify unnecessary friction and recovery gaps, and test proposed improvements against evidence and user-protection criteria. Keep visual preferences distinct from measured results. Never trade informed consent, accessibility or an easy exit for conversion.
 
 ## 4. Design from content and use, not from AI defaults
 

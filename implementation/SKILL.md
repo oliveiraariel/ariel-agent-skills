@@ -4,7 +4,7 @@ description: Implement scoped software work in small vertical slices while prese
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Implementation
@@ -43,6 +43,10 @@ Routine construction should normally use the economical model tier when routing 
 ## Resolve work references
 
 When given an issue or ticket identifier, resolve it against the authorized project's tracker or canonical specification and state the confirmed title and acceptance source before implementation. Ask only if the reference remains genuinely ambiguous. Never infer authority to close a ticket, publish a branch or merge from the identifier alone.
+
+## Baseline and delegated roles
+
+For acceptance-bound work, identify pre-existing changes separately from this delivery before editing. Preserve those changes and report the delivered revision or fingerprint. If an explicitly required independent worker/reviewer/test executor is unavailable, report that limitation rather than simulating its result or silently substituting a self-review. The actual orchestrator owns scheduling and model routing. When an approved criterion is disputed, preserve it until authorized change control resolves it; continue independent in-scope work where safe.
 
 ## Completion gate
 

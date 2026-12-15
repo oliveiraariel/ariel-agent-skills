@@ -4,7 +4,7 @@ description: Diagnose difficult defects and performance regressions with a repro
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # Debugging
@@ -46,6 +46,12 @@ Root-cause analysis may require a strong reasoning tier when the failure is comp
 ## Regression proof and missing seams
 
 Before fixing a defect, reproduce it at a seam that exercises the actual causal path. If the only available seam cannot represent that path, state the limitation and identify the missing architectural seam rather than claiming a superficial regression protects it. When forcing a failure by changing code or a fixture, inspect the diff against the pristine state and confirm the intended mutation actually occurred; restore the original state safely before validating the real fix.
+
+## Diagnosis-only requests and intermittent failures
+
+Follow the failing value or state across the relevant boundaries until locating the earliest evidence-supported divergence from an equivalent successful execution. For non-deterministic failures, retain attempt counts, conditions, correlated observations and a comparable control. A single successful run does not establish root cause or regression safety.
+
+Separate the authorization to diagnose from the authorization to remediate. If the user requests investigation only, return the reproducible finding, competing explanations, confidence and the next discriminating observation or proposed regression test; do not patch the product. If the evidence cannot distinguish causes, state the diagnosis is inconclusive. Do not force an arbitrary retry count that conflicts with the orchestrator's recovery policy.
 
 ## Completion gate
 

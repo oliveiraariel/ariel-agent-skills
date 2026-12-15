@@ -19,7 +19,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.6.1",
+      "version": "0.6.2",
       "execution_profile": {
         "responsibility": "high",
         "model_tier_hint": "strong"
@@ -154,7 +154,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "1.1.1",
+      "version": "1.1.2",
       "evidence": [
         "grilling/SKILL.md"
       ]
@@ -265,7 +265,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.2.1",
+      "version": "0.2.2",
       "evidence": [
         "software-specification/SKILL.md"
       ]
@@ -365,7 +365,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.3.1",
+      "version": "0.3.2",
       "execution_profile": {
         "responsibility": "routine",
         "model_tier_hint": "economy-first-code-specialist-on-remediation"
@@ -445,7 +445,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.4.1",
+      "version": "0.4.2",
       "execution_profile": {
         "responsibility": "adaptive",
         "model_tier_hint": "strong-diagnosis-code-specialist-remediation"
@@ -485,7 +485,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.2.1",
+      "version": "0.2.2",
       "execution_profile": {
         "responsibility": "high",
         "model_tier_hint": "strong"
@@ -591,7 +591,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.3.1",
+      "version": "0.3.2",
       "execution_profile": {
         "responsibility": "routine",
         "model_tier_hint": "economy"
@@ -629,7 +629,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.3.0",
+      "version": "0.3.1",
       "execution_profile": {
         "responsibility": "adaptive",
         "model_tier_hint": "task-dependent"
@@ -786,6 +786,56 @@
       "version": "0.1.0",
       "evidence": [
         "retro/SKILL.md"
+      ]
+    },
+    {
+      "id": "execution-efficiency",
+      "purpose": "Optimize execution economy under the existing runtime and quality contract.",
+      "capabilities": [
+        "execution.efficiency"
+      ],
+      "inputs": [
+        "objective",
+        "execution constraints",
+        "available telemetry"
+      ],
+      "outputs": [
+        "bounded efficiency strategy",
+        "evidence pointers",
+        "resource observations"
+      ],
+      "dependencies": [],
+      "compatible_agents": [],
+      "compatible_models": [],
+      "compatible_runtimes": [],
+      "version": "0.1.0",
+      "evidence": [
+        "execution-efficiency/SKILL.md"
+      ]
+    },
+    {
+      "id": "technical-visualization",
+      "purpose": "Explain technical concepts and system behavior using accurate, portable, editable visuals.",
+      "capabilities": [
+        "documentation.technical-visualization"
+      ],
+      "inputs": [
+        "technical concept or engineering artifact",
+        "audience",
+        "desired output format"
+      ],
+      "outputs": [
+        "visual plan",
+        "editable diagram or presentation when supported",
+        "source and verification pointers"
+      ],
+      "dependencies": [],
+      "compatible_agents": [],
+      "compatible_models": [],
+      "compatible_runtimes": [],
+      "version": "0.1.0",
+      "evidence": [
+        "technical-visualization/SKILL.md"
       ]
     }
   ]

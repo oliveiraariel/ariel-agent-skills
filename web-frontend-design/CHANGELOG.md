@@ -2,6 +2,11 @@
 
 All notable changes to this skill should be documented here.
 
+## 0.3.1 — 2026-12-15
+
+- Added conditional product journey evaluation with evidence, user-protection guardrails and measurable hypotheses.
+- Preserved framework neutrality, operational UI integrity, responsive and accessibility gates.
+
 ## 0.2.0 — 2026-09-07
 
 Identity and portability clarification.

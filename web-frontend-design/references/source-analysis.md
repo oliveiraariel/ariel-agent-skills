@@ -1,6 +1,6 @@
 # Source Analysis and Architecture Rationale
 
-Current identity: **`web-frontend-design`** (`0.2.0`).
+Current identity: **`web-frontend-design`** (`0.3.1`).
 
 This skill is an independent synthesis of several frontend-design projects. Its core is deliberately **framework-neutral for browser-based interfaces**. WordPress is implemented as an optional first-class platform adapter rather than being part of the skill identity.
 
@@ -87,3 +87,6 @@ Version-sensitive platform recommendations must be revalidated against the actua
 The repository skill is MIT-licensed under this repository's license. That license covers the independently written material here; it does not relicense upstream projects.
 
 Do not copy upstream skill files into this repository without separately satisfying their licenses and attribution/NOTICE obligations. Prefer linking to upstream projects or installing them as optional external specialists.
+
+
+The 2026-12-15 [Skillpper evaluation](../../docs/SKILLPPER-SKILLS-EVALUATION.md) identified an additional journey-level UX review opportunity. The product-journey guide is independently authored, not a redistributed upstream file.

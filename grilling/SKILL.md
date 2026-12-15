@@ -4,7 +4,7 @@ description: Clarify ambiguous plans and software requirements through bounded, 
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 
 # Grilling — Decision Interview
@@ -38,6 +38,10 @@ Alternativas: monólito modular (menos complexidade operacional) ou serviços se
 Recomendação proposta: monólito modular, sujeita à confirmação das restrições.
 Destinos: DOC-04, DOC-11, DOC-12. Estado: PROPOSED.
 ```
+
+### Interview interaction channel
+
+When the active interface offers a suitable structured question control, use it for discrete, independent choices if doing so reduces user effort. Preserve Q-IDs, consequences, uncertainty and authority in the decision record. Allow an alternative or defer/undecided response when the choice is not exhaustive; do not force an option or imply approval from silence. Prefer normal conversation for free-form or nuanced decisions and when controls are absent. Fit each round to the actual interface capacity; do not introduce a second question queue or assume a particular agent tool. Continue independent evidence gathering where it cannot prejudice an unresolved human choice.
 
 ## 3. Software engineering decision guides
 

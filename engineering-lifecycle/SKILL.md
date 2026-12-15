@@ -4,7 +4,7 @@ description: Select and coordinate the minimum evidence-gated engineering flow n
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.6.1"
+  version: "0.6.2"
 ---
 
 # Engineering Lifecycle
@@ -99,6 +99,12 @@ Keep two dimensions explicit:
 Do not let historical observability debt indefinitely block a technically validated artifact when there is no evidence that the debt invalidates product integrity. Conversely, never use that separation to waive a real functional, security, concurrency, or integrity defect.
 
 A successful retest after a non-trivial investigation is a learning trigger: keep the lifecycle open through learning classification, scoped dissemination, consistency checking, and closure when Adaptive owns that lifecycle.
+
+## Optional execution and communication support
+
+For work with a material context/cost constraint, sustained tool output or repeated exploration, consult [execution-efficiency](../execution-efficiency/SKILL.md). This is an optional working discipline, not a new scheduler, mandatory stage or authority to downgrade evidence gates. If the skill is unavailable, continue the existing lifecycle normally.
+
+For requested architecture diagrams, technical explanations using diagrams, or technical presentations, consult [technical-visualization](../technical-visualization/SKILL.md). Keep authoritative engineering documents and decisions in their existing locations; an explanatory visual is not an independent specification.
 
 ## Completion gate
 

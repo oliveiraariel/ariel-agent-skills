@@ -4,7 +4,7 @@ description: Turn product intent, project evidence, and domain decisions into an
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Software Specification
@@ -32,6 +32,12 @@ Include, as applicable:
 - stable links to domain/architecture/data design and planned test/evidence IDs.
 
 Prefer one authoritative requirement statement per ID. If the project has an existing valid spec format, extend it rather than imposing a parallel one. Do not demand a separate document for every logical artifact.
+
+## Observable acceptance and numerical requirements
+
+For each material criterion, identify the approved obligation, public observation boundary, test inputs and conditions, expected result, pass/fail predicate and durable evidence location. Cover both accepted and rejected cases when they distinguish interpretations. Do not make a test-only assumption normative.
+
+For quantified requirements, record the measured quantity, unit, exact comparison operator, population or workload, timing boundaries, measurement method, environment and aggregation/window (per-event, average, percentile or sustained service target). Establish the rule for equality at a threshold and how missing or invalid observations are treated. If these details alter approval, resolve them with the decision owner. A result in one environment demonstrates only the stated conditions; do not extrapolate it into a production guarantee.
 
 ## Quality gate
 

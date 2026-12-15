@@ -2,7 +2,7 @@
 
 A portable Agent Skill for designing, implementing, reviewing, and refining **web frontend interfaces across frameworks and languages**, with first-class support for UI/UX, responsive design, accessibility, and optional platform adapters such as WordPress.
 
-**Current version:** `0.2.0` — renamed and clarified framework-neutral baseline, ready for broader field testing.
+**Current version:** `0.3.1` — optional product journey review and ethical UX evaluation.
 
 ## Identity and scope
 
@@ -48,6 +48,7 @@ web-frontend-design/
 │   ├── accessibility.md
 │   ├── audit-checklist.md
 │   ├── design-quality.md
+│   ├── product-journey.md
 │   ├── responsive-design.md
 │   ├── source-analysis.md
 │   └── wordpress-adapter.md

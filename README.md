@@ -10,6 +10,8 @@ Ariel Agent Skills is an independently maintained derivative collection, not an 
 
 Please visit the [original repository](https://github.com/mattpocock/skills) for upstream releases and consider supporting its contributors. See the [third-party attribution and MIT notice](./docs/THIRD-PARTY-SKILLS-NOTICE.md) and [upstream evaluation](./docs/MATT-SKILLS-EVALUATION.md) for provenance and adaptation decisions.
 
+Additional ideas were evaluated from [Skillpper / KipperDev](https://github.com/kipperacademy/skillpper); see the [Skillpper comparison and licensing decision](./docs/SKILLPPER-SKILLS-EVALUATION.md). No unlicensed upstream files were imported.
+
 The repository favors a small set of high-leverage skills over collecting every upstream idea. Skills are selected for broad reuse, clear boundaries, composability, and verifiable outcomes. Provider-specific or low-value workflows are not promoted into the core ecosystem merely because they exist upstream.
 
 ## Core engineering lifecycle
@@ -46,29 +48,31 @@ project-handoff when crossing an execution/session boundary
 
 | Skill | Primary role | Status |
 |---|---|---|
-| [engineering-lifecycle](./engineering-lifecycle/) | Select and coordinate the engineering flow, including terminal obligations and recovery-aware continuity | `0.6.1` |
+| [engineering-lifecycle](./engineering-lifecycle/) | Select and coordinate the engineering flow, including terminal obligations and recovery-aware continuity | `0.6.2` |
 | [project-discovery](./project-discovery/) | Understand the real project, repository root, runtime, and environment before planning | `0.2.1` |
 | [technical-research](./technical-research/) | Evidence-backed technical investigation with authority-aware runtime research | `0.2.1` |
 | [domain-modeling](./domain-modeling/) | Vocabulary, invariants, scenarios, and domain decisions | `0.2.1` |
 | [documentation-governance](./documentation-governance/) | Proportional artifact catalog, elicitation coverage, traceability, authority and audits | `0.3.1` |
-| [grilling](./grilling/) | Evidence-led and dependency-ordered decision elicitation; architecture and documentation guide selection when relevant | `1.1.1` |
+| [grilling](./grilling/) | Evidence-led and dependency-ordered decision elicitation; architecture and documentation guide selection when relevant | `1.1.2` |
 | [grill-me](./grill-me/) | User-facing, runtime-neutral entry point to grilling | `1.1.1` |
 | [grill-with-docs](./grill-with-docs/) | Elicit and persist approved decisions, glossary/ADR records and document-ready handoffs | `1.1.1` |
-| [software-specification](./software-specification/) | Turn intent into an implementable contract | `0.2.1` |
+| [software-specification](./software-specification/) | Turn intent into an implementable contract | `0.2.2` |
 | [work-decomposition](./work-decomposition/) | Build a dependency graph, executable frontier, remediation work, and bounded replanning | `0.5.0` |
 | [software-architecture](./software-architecture/) | Boundaries, durable state, versioned contracts, correlation, and ADR-grade decisions | `0.3.3` |
-| [implementation](./implementation/) | Build scoped vertical slices and bounded remediations | `0.3.1` |
+| [implementation](./implementation/) | Build scoped vertical slices and bounded remediations | `0.3.2` |
 | [testing](./testing/) | Risk-based verification, recovery/contract checks, and regression protection | `0.4.2` |
-| [debugging](./debugging/) | Recovery-aware diagnosis, failure classification, and regression-safe fixes | `0.4.1` |
-| [code-review](./code-review/) | Independent spec/standards review bound to the exact code state | `0.2.1` |
+| [debugging](./debugging/) | Recovery-aware diagnosis, failure classification, and regression-safe fixes | `0.4.2` |
+| [code-review](./code-review/) | Independent spec/standards review bound to the exact code state | `0.2.2` |
 | [security-review](./security-review/) | Threat- and evidence-driven review including observability/privacy boundaries | `0.2.1` |
 | [integration-release](./integration-release/) | Current-HEAD review, CI, merge, post-integration validation, release, and rollback discipline | `0.3.0` |
-| [project-handoff](./project-handoff/) | Recovery-safe continuity across agents/sessions | `0.3.1` |
-| [web-frontend-design](./web-frontend-design/) | Framework-neutral web UI/UX, accessibility, and semantically truthful operational dashboards | `0.3.0` |
+| [project-handoff](./project-handoff/) | Recovery-safe continuity across agents/sessions | `0.3.2` |
+| [web-frontend-design](./web-frontend-design/) | Framework-neutral web UI/UX, accessibility, and semantically truthful operational dashboards | `0.3.1` |
 | [adaptive-orchestrator-bridge](./adaptive-orchestrator-bridge/) | Thin OpenClaw → Adaptive invocation bridge that preserves skills and incomplete/recovery state | `1.3.1` |
 | [investigation](./investigation/) | Evidence-driven recovery and learning analysis | `0.3.0` |
 | [pr](./pr/) | Evidence-backed pull request description and merge risk | `0.1.0` |
 | [retro](./retro/) | Optional engineering-session retrospective and environment improvements | `0.1.0` |
+| [execution-efficiency](./execution-efficiency/) | Optional context, tool and cost discipline without reducing evidence quality | `0.1.0` |
+| [technical-visualization](./technical-visualization/) | Optional evidence-linked diagrams and editable technical presentations | `0.1.0` |
 
 ### Interview and architecture scope
 

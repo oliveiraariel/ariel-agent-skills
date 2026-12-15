@@ -4,7 +4,7 @@ description: Independently review a software change against both the originating
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Code Review
@@ -45,6 +45,10 @@ Code review is high-responsibility analytical work. When model routing supports 
 - Locate the governing specification through explicit references, the originating issue or canonical project documents. Locate repository coding standards and contribution rules. If a required spec is missing, report that axis as unverified, never as passed.
 - If the runtime supports separate reviewers, give each axis a fresh context, identical pinned diff and only its relevant authorities. Otherwise keep separate review passes and report that independence limitation. Report each axis separately, including scope creep and the strongest finding within that axis.
 - Treat common design smells (duplication, feature envy, data clumps, primitive obsession, scattered changes and speculative generality) as evidence-led heuristics, not automatic violations. Repository standards prevail; do not duplicate deterministic lint findings.
+
+## Requirement-level traceability
+
+Within the Spec axis, assess every in-scope requirement ID against the agreed observation boundary and exact reviewed revision. Record expected behavior, observed evidence and a per-obligation verdict (satisfied, contradicted or insufficient evidence). Trace changed externally observable behavior back to approved requirements or delegated decisions as a reverse coverage check. Report unauthorized scope expansion separately from legitimate internal implementation choices. If the only issue is absent evidence, distinguish that from a proven defect; it still cannot satisfy a required gate. Preserve the independent Standards axis and any required security review.
 
 ## Completion gate
 

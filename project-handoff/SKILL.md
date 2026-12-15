@@ -4,7 +4,7 @@ description: Compact current project state into a redacted, pointer-based handof
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Project Handoff
@@ -84,6 +84,12 @@ Reference specs, ADRs, plans, issues, diffs, and large documents by path or URL 
 - Prefer a resumable checkpoint over vague text such as “continue later”: state exactly what is done, what remains, what must not be repeated, and the next safe action.
 - Keep exactly one current-authority handoff path; dated files are historical snapshots only.
 - Resume from the canonical handoff path, never by guessing which dated filename is newest.
+
+## Optional external memory index
+
+When the user explicitly resumes earlier work or asks to recall decisions, consult an already authorized memory index if it is available. Treat its records as leads, then verify relevant claims against the current project baseline and runtime. Do not assume a specific vault, agent, CLI or memory service. Do not install a service or enable background capture by default.
+
+If authorized, store a minimal redacted pointer to the canonical handoff or decision rather than creating a second live specification or handoff. Record source, revision and validity; distinguish superseded history from current authority. Keep private memory storage outside publishable project trees and exclude credentials, confidential data and raw logs. If persistence or verification is unavailable, provide the handoff in the current authorized channel and report the limitation. A compact resume instruction may accompany the canonical pointer.
 
 ## Completion gate
 

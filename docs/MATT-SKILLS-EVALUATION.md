@@ -58,3 +58,15 @@ In-progress status was treated as a warning, not an automatic rejection.
 ## Result
 
 The resulting ecosystem intentionally has fewer skills than the upstream source. Reuse occurred at the **mechanism level**, not by cloning directories. This reduces overlap, runtime coupling, invocation ambiguity, and maintenance cost while retaining the strongest engineering ideas.
+
+## 2026-12-15 follow-up
+
+Upstream snapshot: [665a2d0](https://github.com/mattpocock/skills/commit/665a2d04a818b88e57e5f535f958794134857c25) (main). The changelog reports 1.3.2 and the 1.3.0 promotion of pr, retro and implement-spec to Engineering. This follow-up retains the portable mechanism-level policy, not a directory-for-directory mirror.
+
+- Added portable `pr` and `retro` skills as optional capabilities: review-ready PR descriptions and session-level environmental improvement are distinct from integration and incident investigation.
+- `implement-spec` remains represented by work-decomposition, implementation, integration-release and the Adaptive runtime; no second scheduling authority was introduced.
+- Incorporated targeted upstream improvements into code-review (pinned WIP scope, independent axes, standards discovery), domain-modeling (bounded contexts and ADR discipline), testing (seam coverage and mock fidelity), debugging (real regression seam and mutation verification), implementation (ticket resolution), technical-research (disposable experiment evidence) and software-architecture (interface depth and refactor candidates).
+- Retained the local grilling, grill-me and grill-with-docs implementations: they already preserve dependency-aware elicitation, runtime neutrality and explicit document authority. Retained other established boundaries rather than importing renamed or overlapping skills wholesale.
+- Previously rejected productivity/provider-specific skills and the in-progress category are not automatically promoted. The upstream removed resolving-merge-conflicts; the local integration-release still retains its broader intent-aware conflict handling.
+
+The snapshot is an evaluation input, not an assertion of exact equivalence or exhaustive behavioral testing of every upstream skill.

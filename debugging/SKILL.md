@@ -4,7 +4,7 @@ description: Diagnose difficult defects and performance regressions with a repro
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Debugging
@@ -42,6 +42,10 @@ Root-cause analysis may require a strong reasoning tier when the failure is comp
 - For component failures, use a controlled A/B isolation when safe: reproduce with the suspected component active, hold the environment stable, disable only that component, and compare behavior. If the A/B result isolates the component, inspect the platform-native logs immediately before changing code.
 - A failed hypothesis is useful evidence. Preserve that it was tested and refuted so later investigation does not repeat the same path without new evidence.
 - If ordinary debugging/retry has exhausted materially distinct paths, return the failure history to Adaptive's `investigation` / Recovery Strategist capability rather than inventing another equivalent retry locally.
+
+## Regression proof and missing seams
+
+Before fixing a defect, reproduce it at a seam that exercises the actual causal path. If the only available seam cannot represent that path, state the limitation and identify the missing architectural seam rather than claiming a superficial regression protects it. When forcing a failure by changing code or a fixture, inspect the diff against the pristine state and confirm the intended mutation actually occurred; restore the original state safely before validating the real fix.
 
 ## Completion gate
 

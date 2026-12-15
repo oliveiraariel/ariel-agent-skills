@@ -46,26 +46,29 @@ project-handoff when crossing an execution/session boundary
 
 | Skill | Primary role | Status |
 |---|---|---|
-| [engineering-lifecycle](./engineering-lifecycle/) | Select and coordinate the engineering flow, including terminal obligations and recovery-aware continuity | `0.5.2` |
+| [engineering-lifecycle](./engineering-lifecycle/) | Select and coordinate the engineering flow, including terminal obligations and recovery-aware continuity | `0.6.1` |
 | [project-discovery](./project-discovery/) | Understand the real project, repository root, runtime, and environment before planning | `0.2.1` |
-| [technical-research](./technical-research/) | Evidence-backed technical investigation with authority-aware runtime research | `0.2.0` |
-| [domain-modeling](./domain-modeling/) | Vocabulary, invariants, scenarios, and domain decisions | `0.2.0` |
-| [documentation-governance](./documentation-governance/) | Proportional artifact catalog, elicitation coverage, traceability, authority and audits | `0.1.1` |
-| [grilling](./grilling/) | Evidence-led and dependency-ordered decision elicitation; architecture and documentation guide selection when relevant | `1.0.0` |
-| [grill-me](./grill-me/) | User-facing, runtime-neutral entry point to grilling | `1.0.0` |
-| [grill-with-docs](./grill-with-docs/) | Elicit and persist approved decisions, glossary/ADR records and document-ready handoffs | `1.0.0` |
+| [technical-research](./technical-research/) | Evidence-backed technical investigation with authority-aware runtime research | `0.2.1` |
+| [domain-modeling](./domain-modeling/) | Vocabulary, invariants, scenarios, and domain decisions | `0.2.1` |
+| [documentation-governance](./documentation-governance/) | Proportional artifact catalog, elicitation coverage, traceability, authority and audits | `0.3.1` |
+| [grilling](./grilling/) | Evidence-led and dependency-ordered decision elicitation; architecture and documentation guide selection when relevant | `1.1.1` |
+| [grill-me](./grill-me/) | User-facing, runtime-neutral entry point to grilling | `1.1.1` |
+| [grill-with-docs](./grill-with-docs/) | Elicit and persist approved decisions, glossary/ADR records and document-ready handoffs | `1.1.1` |
 | [software-specification](./software-specification/) | Turn intent into an implementable contract | `0.2.1` |
-| [work-decomposition](./work-decomposition/) | Build a dependency graph, executable frontier, remediation work, and bounded replanning | `0.4.0` |
-| [software-architecture](./software-architecture/) | Boundaries, durable state, versioned contracts, correlation, and ADR-grade decisions | `0.3.2` |
-| [implementation](./implementation/) | Build scoped vertical slices and bounded remediations | `0.3.0` |
-| [testing](./testing/) | Risk-based verification, recovery/contract checks, and regression protection | `0.4.1` |
-| [debugging](./debugging/) | Recovery-aware diagnosis, failure classification, and regression-safe fixes | `0.3.0` |
-| [code-review](./code-review/) | Independent spec/standards review bound to the exact code state | `0.2.0` |
-| [security-review](./security-review/) | Threat- and evidence-driven review including observability/privacy boundaries | `0.2.0` |
-| [integration-release](./integration-release/) | Current-HEAD review, CI, merge, post-integration validation, release, and rollback discipline | `0.2.0` |
+| [work-decomposition](./work-decomposition/) | Build a dependency graph, executable frontier, remediation work, and bounded replanning | `0.5.0` |
+| [software-architecture](./software-architecture/) | Boundaries, durable state, versioned contracts, correlation, and ADR-grade decisions | `0.3.3` |
+| [implementation](./implementation/) | Build scoped vertical slices and bounded remediations | `0.3.1` |
+| [testing](./testing/) | Risk-based verification, recovery/contract checks, and regression protection | `0.4.2` |
+| [debugging](./debugging/) | Recovery-aware diagnosis, failure classification, and regression-safe fixes | `0.4.1` |
+| [code-review](./code-review/) | Independent spec/standards review bound to the exact code state | `0.2.1` |
+| [security-review](./security-review/) | Threat- and evidence-driven review including observability/privacy boundaries | `0.2.1` |
+| [integration-release](./integration-release/) | Current-HEAD review, CI, merge, post-integration validation, release, and rollback discipline | `0.3.0` |
 | [project-handoff](./project-handoff/) | Recovery-safe continuity across agents/sessions | `0.3.1` |
 | [web-frontend-design](./web-frontend-design/) | Framework-neutral web UI/UX, accessibility, and semantically truthful operational dashboards | `0.3.0` |
-| [adaptive-orchestrator-bridge](./adaptive-orchestrator-bridge/) | Thin OpenClaw → Adaptive invocation bridge that preserves skills and incomplete/recovery state | `0.4.0` |
+| [adaptive-orchestrator-bridge](./adaptive-orchestrator-bridge/) | Thin OpenClaw → Adaptive invocation bridge that preserves skills and incomplete/recovery state | `1.3.1` |
+| [investigation](./investigation/) | Evidence-driven recovery and learning analysis | `0.3.0` |
+| [pr](./pr/) | Evidence-backed pull request description and merge risk | `0.1.0` |
+| [retro](./retro/) | Optional engineering-session retrospective and environment improvements | `0.1.0` |
 
 ### Interview and architecture scope
 

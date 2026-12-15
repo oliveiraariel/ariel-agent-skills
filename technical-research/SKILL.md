@@ -4,7 +4,7 @@ description: Resolve technical uncertainty with primary sources, explicit eviden
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Technical Research
@@ -29,6 +29,10 @@ Use for questions that materially affect architecture, implementation, compatibi
 - Prefer bounded experiments that preserve prior state and avoid contaminating persistent operational logs unless the experiment explicitly targets persistence.
 
 Material research that governs architecture, security, recovery, compatibility, or other high-impact decisions should use a strong reasoning tier when model routing is available.
+
+## Durable experiment evidence
+
+For a bounded prototype, isolate it from production state, make the reproduction easy to run, and capture the observed state, decision, limitations and source pointer. Use disposable data by default. Preserve an authorized experiment artifact or branch reference when needed for reproducibility, but do not merge throwaway code simply because the experiment succeeded.
 
 ## Completion gate
 

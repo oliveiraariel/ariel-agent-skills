@@ -4,7 +4,7 @@ description: Design software boundaries, interfaces, seams, data flow, and trade
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.3.2"
+  version: "0.3.3"
 ---
 
 # Software Architecture
@@ -45,6 +45,10 @@ When a system must suppress duplicate recovery, correlate orchestration id, Work
 Recovery/observability event vocabularies are public contracts between producer and consumers. New lifecycle events such as recovered-worker, recovery-analysis, pause, or learning events must be accepted/versioned across the event boundary before deployment; an observer must not crash merely because the producer emitted a legitimate recovery event.
 
 Architecture and cross-boundary contract decisions are high-responsibility work; prefer a strong reasoning tier when model routing is available.
+
+## Interface depth and improvement candidates
+
+Prefer interfaces that hide meaningful complexity behind a small, stable contract. Consider injecting external dependencies and returning explicit results rather than hiding effects; respect the domain and runtime rather than applying these as absolute rules. When proposing refactors, identify observed friction, compare plausible designs and explain which changes reduce the number of places a future change must touch. Keep refactoring proposals separate from authorized implementation.
 
 ## Completion gate
 

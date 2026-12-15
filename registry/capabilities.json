@@ -104,6 +104,14 @@
     {
       "id": "investigation.learning-analysis",
       "description": "Analyze a successful retest after prior failure/revision, determine the evidence-supported reusable lesson and recommend the narrowest useful learning/Skill dissemination scope without mutating knowledge directly."
+    },
+    {
+      "id": "documentation.pull-request",
+      "description": "Draft an evidence-backed pull request body with concise change explanation, before/after evidence and merge risk."
+    },
+    {
+      "id": "improvement.retrospective",
+      "description": "Review a coding session to recommend durable improvements to agent guidance, tools and deterministic quality gates."
     }
   ]
 }

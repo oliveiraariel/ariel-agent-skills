@@ -2,7 +2,11 @@
 
 The portable skills `grilling`, `grill-me` and `grill-with-docs` were adapted from the `mattpocock-skills-fork` repository maintained by `oliveiraariel`, derived from Matt Pocock's skills. The original `skills/productivity/grilling`, `skills/productivity/grill-me` and `skills/engineering/grill-with-docs` were available under the MIT License.
 
-Original source: https://github.com/oliveiraariel/mattpocock-skills-fork
+Original upstream: https://github.com/mattpocock/skills
+
+Historical intermediate fork: `oliveiraariel/mattpocock-skills-fork`.
+
+The engineering ecosystem also adapts mechanisms from upstream code review, domain modeling, TDD, debugging, implementation, architecture and research. On 2026-12-15, the `pr` and `retro` skills were added as portable adaptations of Matt Pocock's engineering skills, with further credit to Dex Horthy's `show-me` for the PR visual-summary technique. See each skill and the upstream evaluation for provenance.
 
 The following MIT notice is retained for the adapted portions:
 
@@ -30,4 +34,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-The remainder of this repository retains its existing license and ownership.
+Original upstream portions and derivative adaptations remain subject to the applicable MIT notice above; independently authored contributions retain their existing license and ownership.

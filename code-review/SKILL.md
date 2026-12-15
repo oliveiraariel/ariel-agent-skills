@@ -4,7 +4,7 @@ description: Independently review a software change against both the originating
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Code Review
@@ -38,6 +38,13 @@ Learned rules:
 - A reviewer should not implement its own required fixes unless the workflow explicitly assigns a separate implementation role; preserve independence between author/remediator and final reviewer when required by the project.
 
 Code review is high-responsibility analytical work. When model routing supports tiers, use the strongest reasoning/review tier rather than downgrading required independent review to an economical implementation tier.
+
+## Review inputs and independent execution
+
+- Resolve the review baseline before inspection. Include committed changes since the merge base and, when in scope, staged, unstaged and untracked files. Record a working-tree fingerprint for uncommitted work; HEAD alone cannot identify it.
+- Locate the governing specification through explicit references, the originating issue or canonical project documents. Locate repository coding standards and contribution rules. If a required spec is missing, report that axis as unverified, never as passed.
+- If the runtime supports separate reviewers, give each axis a fresh context, identical pinned diff and only its relevant authorities. Otherwise keep separate review passes and report that independence limitation. Report each axis separately, including scope creep and the strongest finding within that axis.
+- Treat common design smells (duplication, feature envy, data clumps, primitive obsession, scattered changes and speculative generality) as evidence-led heuristics, not automatic violations. Repository standards prevail; do not duplicate deterministic lint findings.
 
 ## Completion gate
 

@@ -4,7 +4,7 @@ description: Implement scoped software work in small vertical slices while prese
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # Implementation
@@ -39,6 +39,10 @@ Implement the requested work, not an opportunistic rewrite.
 - Under Adaptive control, honor the orchestrator's structured completion footer and never mark a partial result complete just because local checks are green.
 
 Routine construction should normally use the economical model tier when routing is available. Repeatedly failing, returned, or explicitly remedial code work is a candidate for the code-specialist tier; the worker should not override orchestrator policy itself.
+
+## Resolve work references
+
+When given an issue or ticket identifier, resolve it against the authorized project's tracker or canonical specification and state the confirmed title and acceptance source before implementation. Ask only if the reference remains genuinely ambiguous. Never infer authority to close a ticket, publish a branch or merge from the identifier alone.
 
 ## Completion gate
 

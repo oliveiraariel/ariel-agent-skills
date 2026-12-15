@@ -4,7 +4,7 @@ description: Design and execute risk-based software verification with reproducib
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # Testing
@@ -66,6 +66,11 @@ Additional regression cases for persistent investigation/recovery include:
 A bug that consumed meaningful debugging/recovery effort should normally receive the smallest reliable regression test that would have caught it before release.
 
 Routine test construction/execution may use the economical model tier. Remediation of repeatedly failing code/test behavior is a candidate for the code-specialist tier; high-impact test strategy or acceptance analysis may justify a strong reasoning tier under orchestrator policy.
+
+## Test seams and dependency fidelity
+
+- For material test choices, explain what each proposed public seam detects and what it cannot detect. Prefer stable behavior-facing boundaries over internal methods and excessive test seams; agree on material acceptance gaps with the authorized decision-maker.
+- Validate boundary doubles against independent dependency evidence such as documented contracts, captured responses or contract tests. A mock that behaves unlike the real dependency can produce a false pass. Keep internal implementation details out of assertions unless they are themselves a required contract.
 
 ## Completion gate
 

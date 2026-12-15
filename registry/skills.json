@@ -445,7 +445,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "0.4.2",
+      "version": "0.4.3",
       "execution_profile": {
         "responsibility": "adaptive",
         "model_tier_hint": "strong-diagnosis-code-specialist-remediation"

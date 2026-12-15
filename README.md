@@ -61,7 +61,7 @@ project-handoff when crossing an execution/session boundary
 | [software-architecture](./software-architecture/) | Boundaries, durable state, versioned contracts, correlation, and ADR-grade decisions | `0.3.3` |
 | [implementation](./implementation/) | Build scoped vertical slices and bounded remediations | `0.3.2` |
 | [testing](./testing/) | Risk-based verification, recovery/contract checks, and regression protection | `0.4.2` |
-| [debugging](./debugging/) | Recovery-aware diagnosis, failure classification, and regression-safe fixes | `0.4.2` |
+| [debugging](./debugging/) | Recovery-aware diagnosis, failure classification, and regression-safe fixes | `0.4.3` |
 | [code-review](./code-review/) | Independent spec/standards review bound to the exact code state | `0.2.2` |
 | [security-review](./security-review/) | Threat- and evidence-driven review including observability/privacy boundaries | `0.2.1` |
 | [integration-release](./integration-release/) | Current-HEAD review, CI, merge, post-integration validation, release, and rollback discipline | `0.3.0` |

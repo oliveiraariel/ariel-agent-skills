@@ -4,7 +4,7 @@ description: Diagnose difficult defects and performance regressions with a repro
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "0.4.2"
+  version: "0.4.3"
 ---
 
 # Debugging
@@ -55,4 +55,4 @@ Separate the authorization to diagnose from the authorization to remediate. If t
 
 ## Completion gate
 
-Debugging is complete when the root cause is evidence-backed, the original reproduction no longer fails for the right reason, recovery/redispatch decisions are justified when relevant, the failure is correctly classified, and a regression check protects the causal behavior.
+For diagnosis-only work, the diagnostic obligation is complete when the failure classification and causal conclusion are supported by evidence, or when the remaining uncertainty and next discriminating observation are explicit. An inconclusive diagnosis is not a resolved defect. For authorized remediation, debugging is complete when the root cause is evidence-backed, the original reproduction no longer fails for the right reason, recovery/redispatch decisions are justified when relevant, the failure is correctly classified, and a regression check protects the causal behavior.

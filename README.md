@@ -2,6 +2,14 @@
 
 A compact, runtime-neutral software-engineering skill ecosystem maintained by Ariel Oliveira.
 
+## Origins, attribution and ongoing maintenance
+
+This collection originated from a fork of [Matt Pocock's Skills](https://github.com/mattpocock/skills). Matt Pocock and the upstream contributors deserve explicit credit for the original skills, engineering practices, and ideas that formed the foundation of this repository.
+
+Ariel Agent Skills is an independently maintained derivative collection, not an official Matt Pocock project. It continues to draw on upstream improvements, selectively adapting and integrating them into its own engineering ecosystem. It also includes original skills, independent extensions, and appropriately licensed skills or ideas discovered in other projects. Original authors retain credit for their respective contributions; inclusion here does not imply authorship by the maintainer.
+
+Please visit the [original repository](https://github.com/mattpocock/skills) for upstream releases and consider supporting its contributors. See the [third-party attribution and MIT notice](./docs/THIRD-PARTY-SKILLS-NOTICE.md) and [upstream evaluation](./docs/MATT-SKILLS-EVALUATION.md) for provenance and adaptation decisions.
+
 The repository favors a small set of high-leverage skills over collecting every upstream idea. Skills are selected for broad reuse, clear boundaries, composability, and verifiable outcomes. Provider-specific or low-value workflows are not promoted into the core ecosystem merely because they exist upstream.
 
 ## Core engineering lifecycle

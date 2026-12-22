@@ -108,8 +108,8 @@ Adaptive and inspect them when needed:
 
 ```bash
 adaptive-orchestrator agent-roles set-default \
-  --planner adaptive --worker main --authorize --actor user \
-  --reason "Adaptive coordinates; Main executes"
+  --planner main --worker executor --authorize --actor user \
+  --reason "Main coordinates, executor works"
 adaptive-orchestrator agent-roles default
 ```
 
@@ -160,7 +160,7 @@ python3 "{baseDir}/scripts/invoke.py" fallback-direto \
   --project-root "/absolute/project/root" \
   --orchestration-id "existing-orchestration-id" \
   --work-unit-id "known-work-unit-id" \
-  --owner-agent adaptive --actor operator \
+  --owner-agent main --actor operator \
   --reason "User requested direct coordinator execution" --authorize
 ```
 
@@ -421,8 +421,8 @@ When Adaptive enables persistent investigation/recovery, the bridge remains a tr
 ## Security rules
 
 - Never print, echo, persist, or place Gateway credentials in a prompt or command argument.
-- Token authentication uses `OPENCLAW_GATEWAY_TOKEN`; password authentication uses `OPENCLAW_GATEWAY_PASSWORD`. An unauthenticated local Gateway needs neither.
-- Credentials must arrive through OpenClaw's per-skill environment injection or the trusted host environment.
+- For environment-based authentication, token mode uses `OPENCLAW_GATEWAY_TOKEN`; password authentication uses `OPENCLAW_GATEWAY_PASSWORD`. An unauthenticated local Gateway needs neither.
+- On managed Devstation use the local private credential file resolved by Adaptive. Run `scripts/invoke.py --check-gateway` and require `gateway_authenticated: true` before admission. A missing shell token alone is inconclusive. Other installations may use trusted per-skill injection or the host environment.
 - Do not request provider/model overrides unless the user explicitly requires them and Gateway policy authorizes them.
 - Do not edit the Adaptive core to work around a denied execution policy.
 - If the helper reports missing prerequisites, report the missing prerequisite rather than silently bypassing the bridge.

@@ -226,6 +226,9 @@ def _resolve_explicit_root(root: Path) -> tuple[list[str], dict[str, str]]:
             "ADAPTIVE_ORCHESTRATOR_PYTHON to an authorized Python interpreter."
         )
     env = os.environ.copy()
+    if env.get("ADAPTIVE_LOCAL_GATEWAY") == "1":
+        env.pop("ADAPTIVE_EXECUTION_PROFILE_SELECTION_FILE", None)
+        env["PATH"] = os.pathsep.join(dict.fromkeys(env.get("PATH", os.defpath).split(os.pathsep)))
     env["PYTHONPATH"] = str(root / "src") + (os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
     return [str(candidate), "-m", "adaptive_orchestrator"], env
 

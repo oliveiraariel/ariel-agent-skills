@@ -36,6 +36,8 @@ and incident rationale.
 
 ## Gateway credentials
 
+In Devstation, the managed Equilíbrio profile uses main as planner and executor as worker, with at most three workers per orchestration. The reviewer runs separately after delivery. The local Gateway credential is resolved from a private file. Use `scripts/invoke.py --check-gateway` to verify authentication. Never export a global token.
+
 The bridge remains eligible across token, password, and unauthenticated Gateway modes. For token authentication, `OPENCLAW_GATEWAY_TOKEN` is the primary environment variable and can be injected through OpenClaw's per-skill `apiKey` / SecretRef mechanism. Password authentication uses `OPENCLAW_GATEWAY_PASSWORD`.
 
 Do not put Gateway credentials in `SKILL.md`, prompts, shell arguments, or repository files.
@@ -46,7 +48,7 @@ Do not put Gateway credentials in `SKILL.md`, prompts, shell arguments, or repos
 python3 adaptive-orchestrator-bridge/scripts/invoke.py \
   --single-unit \
   --objective "Respond exactly with BRIDGE_OK." \
-  --agent main \
+  --agent executor \
   --accept BRIDGE_OK
 ```
 

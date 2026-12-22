@@ -1158,3 +1158,17 @@ def test_multi_agent_preserves_explicit_project_root(monkeypatch, tmp_path):
         captured["guarded_arguments"]
     ) == tmp_path.resolve()
     assert "--constraint" in captured["guarded_arguments"]
+
+
+def test_gateway_probe_never_dispatches(monkeypatch):
+    monkeypatch.delenv("ADAPTIVE_ORCHESTRATOR_ROOT", raising=False)
+    monkeypatch.setattr(bridge, "resolve_command", lambda: ["adaptive-orchestrator"])
+    monkeypatch.setattr(bridge, "_runtime_preflight", lambda *a: {"ok": True})
+    calls = []
+    def probe(cmd, **kwargs):
+        calls.append(cmd)
+        return SimpleNamespace(returncode=1)
+    monkeypatch.setattr(bridge.subprocess, "run", probe)
+    assert bridge.main(["--check-gateway"]) == 1
+    assert bridge.main(["--check-gateway", "--multi-agent"]) == 2
+    assert calls == [["adaptive-orchestrator", "doctor", "--check-gateway"]]

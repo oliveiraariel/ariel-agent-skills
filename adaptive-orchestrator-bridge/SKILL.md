@@ -39,7 +39,7 @@ For one authorized scope of project work (one current phase under full-system/v1
 
 ## Invocation
 
-Invoke the helper at `{baseDir}/scripts/invoke.py` on the host. Pass only the actual delegated work as `--objective`; do not include outer instructions such as “use Adaptive” in the nested objective. Use `--agent main` unless the user or project context identifies another OpenClaw agent/workspace that owns the target project. For quality profiles, Adaptive resolves the planner and worker from its persistent operator policy; do not synthesize or remember `--planner-agent` in this skill.
+Invoke the helper at `{baseDir}/scripts/invoke.py` on the host. Pass only the actual delegated work as `--objective`; do not include outer instructions such as “use Adaptive” in the nested objective. Use the configured worker. The examples assume DevStation Equilíbrio (main plans, executor works, at most three concurrent workers). For other installations follow the persisted agent roles and concurrency limit. For quality profiles, Adaptive resolves the planner and worker from its persistent operator policy; do not synthesize or remember `--planner-agent` in this skill.
 
 **Mandatory for `--multi-agent` and `--durable-single-worker`:** always pass `--project-root` with the explicit, existing **absolute path of the target project directory**. Do not omit this option, infer it from the current shell directory, or attempt to extract it from the natural-language objective. Without a project root the Bridge cannot prove durable admission or query the same project's authoritative checkpoint. The helper now refuses an invocation missing this argument with `BRIDGE_PROJECT_ROOT_REQUIRED` (or `BRIDGE_PROJECT_ROOT_INVALID` for a nonexistent directory). Never work around this guard by bypassing the Bridge.
 
@@ -49,9 +49,13 @@ Invoke the helper at `{baseDir}/scripts/invoke.py` on the host. Pass only the ac
 python3 "{baseDir}/scripts/invoke.py" \
   --single-unit \
   --objective "Analyze this project and return the next safe engineering step." \
-  --agent main \
+  --agent executor \
   --accept "next safe engineering step delivered"
 ```
+
+### Local verification without dispatch
+
+Run `python3 "{baseDir}/scripts/invoke.py" --check-gateway` alone with a compatible Adaptive. Require exit zero and `gateway_authenticated: true` before reporting success. Never print credentials. Pass the actual session key via `--openclaw-session-key` at project admission when not provided by the host. Never invent one.
 
 ### Multiagent project example
 
@@ -59,9 +63,9 @@ python3 "{baseDir}/scripts/invoke.py" \
 python3 "{baseDir}/scripts/invoke.py" \
   --multi-agent \
   --objective "Implement the authorized project objective using the project governance and current repository state." \
-  --agent main \
+  --agent executor \
   --project-root "/absolute/path/to/target-project" \
-  --max-concurrency 4
+  --max-concurrency 3
 ```
 
 The helper removes its private `--multi-agent` selector before invoking Adaptive and automatically appends a recursion-guard constraint. Each worker delegated by Adaptive is already under orchestrator control and must not invoke this bridge again.
@@ -72,7 +76,7 @@ The helper removes its private `--multi-agent` selector before invoking Adaptive
 python3 "{baseDir}/scripts/invoke.py" \
   --durable-single-worker \
   --objective "Implement the authorized continuity-sensitive project change." \
-  --agent main \
+  --agent executor \
   --project-root "/absolute/path/to/target-project"
 ```
 
@@ -196,7 +200,7 @@ If additional project work becomes necessary after the Adaptive result, delegate
 
 `--multi-agent` means **dynamic logical worker sessions**, not a permanent pool of newly configured OpenClaw agent profiles.
 
-Adaptive may create multiple independent runtime sessions for ready Work Units and may run 2, 3, 4, 6, or more concurrently up to the configured/policy limit when real dependencies and workspace safety permit. The same configured OpenClaw agent id may own multiple independent worker sessions; role and selected skills specialize each Work Unit.
+Adaptive may create multiple independent runtime sessions for ready Work Units and may run them concurrently up to the configured policy limit (three for DevStation Equilíbrio) when real dependencies and workspace safety permit. The same configured OpenClaw agent id may own multiple independent worker sessions; role and selected skills specialize each Work Unit.
 
 The bridge must preserve the skill set selected by Adaptive for each Work Unit. Selected skills are capability instructions for the delegated worker; do not replace them with a generic bridge prompt or strip them from the task configuration.
 

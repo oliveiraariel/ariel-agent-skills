@@ -854,6 +854,14 @@ def main(argv: list[str] | None = None) -> int:
     if not preflight.get("ok"):
         return _print_preflight_failure(preflight)
 
+    if "--check-gateway" in arguments:
+        if arguments != ["--check-gateway"] or diagnose:
+            print("Use --check-gateway alone.", file=sys.stderr)
+            return 2
+        return subprocess.run(
+            [*command, "doctor", "--check-gateway"], env=environment, check=False
+        ).returncode
+
     if diagnose:
         probe = subprocess.run(
             [

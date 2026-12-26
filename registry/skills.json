@@ -209,7 +209,7 @@
       "compatible_agents": [],
       "compatible_models": [],
       "compatible_runtimes": [],
-      "version": "1.1.1",
+      "version": "1.1.2",
       "evidence": [
         "grill-with-docs/SKILL.md",
         "software-architecture/references/pattern-decision-guide.md"

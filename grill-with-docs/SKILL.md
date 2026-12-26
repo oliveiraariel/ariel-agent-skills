@@ -4,7 +4,7 @@ description: Conduct documentation-driven software decision interviews and persi
 license: MIT
 metadata:
   author: oliveiraariel
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 
 # Grill With Docs — Elicitation With Durable Records
@@ -25,7 +25,7 @@ For full-system/v1 use the [phase interview protocol](../documentation-governanc
    - `../documentation-governance/references/elicitation-coverage.md`
    - `../documentation-governance/references/artifact-contracts.md`
 3. Select the **applicable** documents and target decision IDs. Distinguish a product PRD from an SRS, a domain rule from an architectural design choice, and a design decision from an implementation fact.
-4. Locate the project's **existing canonical** decision register, glossary and ADR location. If no locations are defined, propose a single `docs/decisions/decision-log.md` for durable decisions, `docs/domain/glossary.md` for vocabulary and `docs/adr/` for architectural trade-offs, **subject to project conventions and write authorization**. Do not create competing sources of truth.
+4. Locate the project's **existing canonical** decision register, glossary and ADR location. If no locations are defined, propose a single decision-log.md in the project’s docs/decisions directory for durable decisions, glossary.md in the project’s docs/domain directory for vocabulary and the project’s docs/adr directory for architectural trade-offs, **subject to project conventions and write authorization**. Do not create competing sources of truth.
 
 ## Interview and update loop
 
